@@ -44,7 +44,43 @@ fn solution_star_one(trees: &HashMap<(usize, usize), bool>) -> u32{
 }
 
 fn solution_star_two(trees: &HashMap<(usize, usize), bool>) -> u32{
-    1
+    let mut count = 0;
+    trees.keys().for_each(|top_left| {
+        for x in (top_left.0)..SIZE {
+            for y in (top_left.1 + 1)..SIZE {
+                let top_right = (x, y);
+                let delta = (top_right.1 - top_left.1, top_right.0 - top_left.0);
+                
+                if delta.0 == 0 && delta.1 == 0 {
+                    continue;
+                }
+                
+                if trees.get(&top_right).is_none() {
+                    continue;
+                }
+                
+                if delta.1 > top_left.1 {
+                    continue;
+                }
+                let bottom_left = (top_left.0 + delta.0, top_left.1 - delta.1);
+                if trees.get(&bottom_left).is_none() {
+                    continue;
+                }
+
+                if delta.1 > top_right.1 {
+                    continue;
+                }
+                let bottom_right = (top_right.0 + delta.0, top_right.1 -  delta.1);
+                if trees.get(&bottom_right).is_none() {
+                    continue;
+                }
+
+                count += 1;
+            }
+        }
+    });
+
+    count
 }
 
 fn main() {
