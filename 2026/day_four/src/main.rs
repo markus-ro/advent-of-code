@@ -37,19 +37,12 @@ fn solve_line(line: &[u8]) -> usize {
     line.len()
 }
 
-fn solution_star_one(lines: &Vec<Vec<u8>>) -> u16 {
-    let mut total_min: u16 = 0;
-    lines.iter().for_each(|line| {
-        let min_pattern = solve_line(line);
-        total_min += min_pattern as u16;
-    });
-
-    total_min
+fn solution_star_one(lines: &[Vec<u8>]) -> usize {
+    lines.iter().map(|l| solve_line(l)).sum()
 }
 
-fn solution_star_two(lines: &Vec<Vec<u8>>) -> u16 {
-    let flat: Vec<u8> = lines.concat();
-    solve_line(&flat) as u16
+fn solution_star_two(lines: &[Vec<u8>]) -> usize{
+    solve_line(&lines.concat())
 }
 
 fn main() {
