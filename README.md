@@ -13,7 +13,7 @@ python day_x.py input_data.txt
 ```
 
 # Advent of Code 2026
-![Rust](https://img.shields.io/badge/RUST-000000?logo=rust&logoColor=white) ![](https://img.shields.io/badge/Stars%20⭐-4-yellow) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+![Rust](https://img.shields.io/badge/RUST-000000?logo=rust&logoColor=white) ![](https://img.shields.io/badge/Stars%20⭐-8-yellow) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 Rust solutions for 2026 riddles in [Advent of Code](https://adventofcode.com/).
 You can run the solutions by navigating into the corresponding folder and execute:
