@@ -13,7 +13,7 @@ python day_x.py input_data.txt
 ```
 
 # Advent of Code 2026
-![Rust](https://img.shields.io/badge/RUST-000000?logo=rust&logoColor=white) ![](https://img.shields.io/badge/Stars%20⭐-12-yellow) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+![Rust](https://img.shields.io/badge/RUST-000000?logo=rust&logoColor=white) ![](https://img.shields.io/badge/Stars%20⭐-16-yellow) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 Rust solutions for 2026 riddles in [Advent of Code](https://adventofcode.com/).
 You can run the solutions by navigating into the corresponding folder and execute:
@@ -21,3 +21,5 @@ You can run the solutions by navigating into the corresponding folder and execut
 ```console
 cargo run <path_to_input_as_file>
 ```
+
+Starting with day six, I incoperated AI to solve the second part of the riddles. The first part is always solved by me first without any AI assistance. I mainly did this to aid me in learning Rust and to "learn" best practices in cooperation with AI for problem solving.
